@@ -1,20 +1,20 @@
 {
-  "name": "Dary Nails spa",
-  "short_name": "Dary",
+  "name": "MelNails",
+  "short_name": "MelNails",
   "description": "Uñas y belleza - Tu espacio de cuidado personal",
-  "start_url": "/dary-nails-spa/",
-  "scope": "/dary-nails-spa/",
+  "start_url": "/melnails/",
+  "scope": "/melnails/",
   "display": "standalone",
   "background_color": "#ec4899",
   "theme_color": "#ec4899",
   "icons": [
     {
-      "src": "/dary-nails-spa/icons/icon-192x192.png",
+      "src": "/melnails/icons/icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/dary-nails-spa/icons/icon-512x512.png",
+      "src": "/melnails/icons/icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
